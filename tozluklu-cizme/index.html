@@ -20,8 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="/assets/tozluklu/hero-genis.webp" media="(min-width:901px)">
-<link rel="preload" as="image" href="/assets/tozluklu/hero-logolu.webp" media="(max-width:900px)">
+<link rel="preload" as="image" href="/assets/tozluklu/hero-genis.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProductGroup","name":"Kadın Tozluklu Çıkartılabilir Çizme","description":"Tozluğu çıkarılabilen kadın çizme: tozluk takılıyken çizme, çıkarıldığında bilek boyu bot.","brand":{"@type":"Brand","name":"Nokta Ayakkabıcılık"},"variesBy":["https://schema.org/color","https://schema.org/size"],"hasVariant":[{"@type":"Product","name":"Kadın Tozluklu Çıkartılabilir Çizme Siyah","color":"Siyah","image":"https://www.noktaayakkabicilik.com/assets/tozluklu/siyah-cift.webp","offers":{"@type":"Offer","price":"2449","priceCurrency":"TRY","availability":"https://schema.org/InStock","url":"https://www.shopier.com/noktaayakkabi/51722203"}},{"@type":"Product","name":"Kadın Tozluklu Çıkartılabilir Çizme Acı Kahve","color":"Acı Kahve","image":"https://www.noktaayakkabicilik.com/assets/tozluklu/kahve-cift.webp","offers":{"@type":"Offer","price":"2449","priceCurrency":"TRY","availability":"https://schema.org/InStock","url":"https://www.shopier.com/noktaayakkabi/51722178"}}]}</script>
 <script src="/assets/nokta-pixel.js" defer></script>
 <script src="/assets/nokta-ga.js" defer></script>
@@ -211,10 +210,18 @@ footer a{text-decoration:none;margin:0 10px}
   .top nav{display:none}
   .hero{grid-template-columns:1fr;height:auto;min-height:0;max-height:none}
   .hero{display:block;background:#fff}
-  .hero-img{position:relative;inset:auto}
-  .hero-img img{height:auto;aspect-ratio:768/1360}
-  .hero-txt{grid-column:auto}
-  .hero-txt{padding:44px 24px 64px}
+  .hero-img{position:relative;inset:auto;height:42svh;min-height:280px;background:#e3e0dc}
+  .hero-img img{height:100%;width:100%;object-fit:cover;object-position:6% 50%}
+  .hero-txt{grid-column:auto;padding:20px 20px 30px;text-align:center;align-items:center}
+  .lead-uzun{display:none}
+  .hero-txt .eyebrow{font-size:10px;letter-spacing:.28em}
+  .hero-txt h1{font-size:40px!important;margin:10px 0 10px;line-height:1.02}
+  .hero-txt p.lead{font-size:15px;line-height:1.5;max-width:22em}
+  .hero-txt .price-row{margin:14px 0 2px;justify-content:center}
+  .hero-txt .price-row .now{font-size:28px}
+  .hero-txt .price-note{font-size:12px}
+  .hero-txt .cta-row{margin-top:16px;width:100%;flex-wrap:nowrap;gap:10px}
+  .hero-txt .cta-row .btn{flex:1;height:50px;padding:0 12px}
   .duo{padding:84px 0}
   .renkler{padding:72px 0 20px}
   .nasil{padding:64px 0 10px}
@@ -238,6 +245,13 @@ footer a{text-decoration:none;margin:0 10px}
   .bar{display:flex}
   .perks li b{min-width:120px}
 }
+@media (max-width:900px) and (max-height:720px){
+  .hero-img{height:36svh;min-height:220px}
+  .hero-txt{padding-top:14px}
+  .hero-txt h1{font-size:34px!important;margin:6px 0 6px}
+  .hero-txt p.lead,.hero-txt .price-note{display:none}
+  .hero-txt .price-row{margin-top:8px}
+}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 </style>
 </head>
@@ -253,11 +267,11 @@ footer a{text-decoration:none;margin:0 10px}
 
 <main>
 <section class="hero">
-  <div class="hero-img"><picture><source media="(min-width:901px)" srcset="/assets/tozluklu/hero-genis.webp"><img src="/assets/tozluklu/hero-logolu.webp" alt="Acı kahve tozluklu çizme giyen kadın, arkada Nokta logosu" width="768" height="1360" fetchpriority="high"></picture></div>
+  <div class="hero-img"><picture><source srcset="/assets/tozluklu/hero-genis.webp"><img src="/assets/tozluklu/hero-logolu.webp" alt="Acı kahve tozluklu çizme giyen kadın, arkada Nokta logosu" width="768" height="1360" fetchpriority="high"></picture></div>
   <div class="hero-txt">
     <span class="eyebrow">Nokta · Kış koleksiyonu</span>
     <h1>İki görünüm.<br><em>Tek çift.</em></h1>
-    <p class="lead">Tozluğu tak, diz boyu çizme. Çıkar, şık bir bilek botu. Sabah ofiste, akşam yemekte; ayakkabı değiştirmeden tarzını değiştir.</p>
+    <p class="lead">Tozluğu tak, diz boyu çizme. Çıkar, şık bir bilek botu.<span class="lead-uzun"> Sabah ofiste, akşam yemekte; ayakkabı değiştirmeden tarzını değiştir.</span></p>
     <div class="price-row"><span class="now">2.449 TL</span><span class="was">4.350 TL</span></div>
     <p class="price-note">Ücretsiz kargo · İki renk birden al, sepette 400 TL indirim kazan</p>
     <div class="cta-row">
