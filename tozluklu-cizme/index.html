@@ -121,11 +121,12 @@ em{font-style:italic}
 .steps span{font-size:13px;color:var(--muted);line-height:1.5;display:block;margin-top:4px}
 
 /* editorial */
-.edit{display:grid;grid-template-columns:1fr 1.25fr .95fr;gap:0;height:min(92svh,820px);min-height:600px}
+.edit{display:grid;grid-template-columns:auto 1.25fr .95fr;gap:0;height:min(92svh,820px);min-height:600px}
 .edit figure{position:relative;overflow:hidden;background:#ddd6cc}
 .edit img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
 .edit figure:hover img{transform:scale(1.025)}
-.k-fig img{object-position:50% 62%}
+.k-fig{height:100%;aspect-ratio:1520/2688}
+.k-fig img{object-position:50% 100%}
 .edit .tall{grid-row:span 2}
 .edit figcaption{position:absolute;left:24px;bottom:22px;color:#fff;font-family:var(--serif);font-style:italic;font-size:18px;text-shadow:0 1px 18px rgba(0,0,0,.35)}
 .quote{background:var(--ink);color:#efe9e1;display:flex;flex-direction:column;justify-content:center;padding:clamp(40px,6vw,88px)}
@@ -242,8 +243,8 @@ footer a{text-decoration:none;margin:0 10px}
   .steps{grid-template-columns:1fr;gap:18px}
   .edit{grid-template-columns:1fr;height:auto}
   .edit figure{aspect-ratio:4/5}
-  .edit .k-fig{aspect-ratio:3/4.4}
-  .edit .k-fig img{object-position:50% 70%}
+  .edit .k-fig{aspect-ratio:1520/2688;height:auto}
+  .edit .k-fig img{object-position:50% 50%}
   .edit .tall{grid-row:auto}
   .shop{padding:84px 0}
   .gallery{position:static;grid-template-columns:1fr}
