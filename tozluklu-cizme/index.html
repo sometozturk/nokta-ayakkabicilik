@@ -84,6 +84,17 @@ em{font-style:italic}
 .rv.in{opacity:1;transform:none}
 
 /* 2-in-1 */
+.nasil{background:#fff;padding:110px 0 30px}
+.nasil-grid{max-width:1240px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:1.35fr 1fr;gap:64px;align-items:center}
+.nasil-img{overflow:hidden;border-radius:2px}
+.nasil-img img{width:100%;height:auto;transition:transform 1.4s var(--ease)}
+.nasil-img:hover img{transform:scale(1.02)}
+.nasil-txt h2{font-size:clamp(38px,4.4vw,64px);margin:16px 0 30px}
+.nasil-txt h2 em{color:var(--kahve)}
+.adim{list-style:none;border-top:1px solid var(--line)}
+.adim li{display:grid;grid-template-columns:56px 1fr;gap:8px;padding:20px 0;border-bottom:1px solid var(--line);font-size:15px;color:#4a4540;line-height:1.55}
+.adim b{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--kahve);line-height:1.2}
+.adim strong{color:var(--ink);font-weight:600}
 .renkler{padding:110px 0 40px;background:#fff;text-align:center}
 .renk-head h2{font-size:clamp(40px,5.2vw,80px);margin:16px 0 28px}
 .renk-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:48px auto 0;max-width:860px}
@@ -109,7 +120,7 @@ em{font-style:italic}
 .steps span{font-size:13px;color:var(--muted);line-height:1.5;display:block;margin-top:4px}
 
 /* editorial */
-.edit{display:grid;grid-template-columns:1.25fr 1fr;gap:0}
+.edit{display:grid;grid-template-columns:1.25fr 1fr;gap:0;min-height:640px}
 .edit figure{position:relative;overflow:hidden;background:#ddd6cc}
 .edit img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
 .edit figure:hover img{transform:scale(1.025)}
@@ -206,6 +217,10 @@ footer a{text-decoration:none;margin:0 10px}
   .hero-txt{padding:44px 24px 64px}
   .duo{padding:84px 0}
   .renkler{padding:72px 0 20px}
+  .nasil{padding:64px 0 10px}
+  .nasil-grid{grid-template-columns:1fr;gap:32px;padding:0}
+  .nasil-txt{padding:0 24px}
+  .edit{min-height:0}
   .renk-grid{gap:10px;margin-top:36px}
   .duo-grid,.shop-grid{grid-template-columns:1fr;gap:40px}
   .duo-stage{order:-1}
@@ -252,6 +267,21 @@ footer a{text-decoration:none;margin:0 10px}
   </div>
 </section>
 
+<section class="nasil" aria-labelledby="nasil-h">
+  <div class="nasil-grid">
+    <figure class="nasil-img rv"><img src="/assets/tozluklu/giyerken.webp" alt="Yatakta oturup siyah botu giyen kadın, çıkarılmış tozluk yanında" loading="lazy"></figure>
+    <div class="nasil-txt rv">
+      <span class="eyebrow">Nasıl giyilir?</span>
+      <h2 id="nasil-h">Önce bot. <em>Sonra tozluk.</em></h2>
+      <ol class="adim">
+        <li><b>01</b><span><strong>Botu giy.</strong> Botun yanında fermuar var, kolayca giyilir.</span></li>
+        <li><b>02</b><span><strong>Tozluğu geçir.</strong> Tozluğu botun üzerinden çek, diz boyu çizme olsun.</span></li>
+        <li><b>03</b><span><strong>İstersen çıkar.</strong> Tozluğu çek çıkar, katla, çantaya at. Bilek botuyla devam et.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section class="renkler" aria-label="Renkler">
   <div class="wrap">
     <div class="renk-head rv"><span class="eyebrow">Tozluklu Çizme</span><h2>İki renk. <em>İki görünüm.</em></h2><a class="btn btn-dark" href="#satin-al">2.449 TL · Hemen Al</a></div>
@@ -273,11 +303,6 @@ footer a{text-decoration:none;margin:0 10px}
         <button type="button" aria-pressed="true" data-v="cizme">Çizme</button>
         <button type="button" aria-pressed="false" data-v="bot">Bot</button>
       </div>
-      <div class="steps">
-        <div><b>01</b><span>Botun yanında fermuar var, kolay giyilir</span></div>
-        <div><b>02</b><span>Tozluğu üstten geçir, diz boyu çizme olsun</span></div>
-        <div><b>03</b><span>Kalın blok topuk, gün boyu rahat</span></div>
-      </div>
     </div>
     <div class="duo-stage rv">
       <img src="/assets/tozluklu/siyah-cift.webp" alt="Siyah tozluklu çizme, tozluk takılı" data-v="cizme" loading="lazy">
@@ -287,8 +312,7 @@ footer a{text-decoration:none;margin:0 10px}
 </section>
 
 <section class="edit" aria-label="Kombin fotoğrafları">
-  <figure class="tall rv"><img src="/assets/tozluklu/ayna.webp" alt="Siyah tozluklu çizme, siyah etek ve çorapla kombin" loading="lazy"><figcaption>Etek ve ince çorapla</figcaption></figure>
-  <figure class="rv"><img src="/assets/tozluklu/giyerken.webp" alt="Tozluğu çıkarılmış siyah bot giyen kadın, tozluk yatakta" loading="lazy"><figcaption>Tozluk çıkar, bot olsun</figcaption></figure>
+  <figure class="rv"><img src="/assets/tozluklu/ayna.webp" alt="Siyah tozluklu çizme, siyah etek ve çorapla kombin" loading="lazy"><figcaption>Etek ve ince çorapla</figcaption></figure>
   <div class="quote rv"><p>“Bir çift ayakkabı,<br>iki ayrı stil.”</p><small>Ayakkabıcılıkta son nokta</small></div>
 </section>
 
