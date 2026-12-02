@@ -11,7 +11,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/50852879",
     "category": "",
     "categories": [],
-    "stock": 27,
+    "stock": 26,
     "sizeStock": [
       {
         "size": "36",
@@ -39,7 +39,7 @@
       },
       {
         "size": "42",
-        "stock": 1
+        "stock": 0
       },
       {
         "size": "43",
@@ -61,8 +61,7 @@
     "price": "1400",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_de9c4d9d19985fbe8a837117785526a9.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_de9c4d9d19985fbe8a837117785526a9.jpeg",
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_4516a1ab64fe0f54b8e9f881945381b1.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_de9c4d9d19985fbe8a837117785526a9.jpeg"
     ],
     "filename": "28.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/40842343",
@@ -211,7 +210,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/51008327",
     "category": "",
     "categories": [],
-    "stock": 19,
+    "stock": 18,
     "sizeStock": [
       {
         "size": "36",
@@ -239,7 +238,7 @@
       },
       {
         "size": "42",
-        "stock": 2
+        "stock": 1
       },
       {
         "size": "43",
@@ -871,7 +870,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/50850691",
     "category": "",
     "categories": [],
-    "stock": 27,
+    "stock": 26,
     "sizeStock": [
       {
         "size": "36",
@@ -899,7 +898,7 @@
       },
       {
         "size": "42",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "43",
@@ -3201,7 +3200,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/52907887",
     "category": "",
     "categories": [],
-    "stock": 27,
+    "stock": 26,
     "sizeStock": [
       {
         "size": "36",
@@ -3233,7 +3232,7 @@
       },
       {
         "size": "43",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "44",
