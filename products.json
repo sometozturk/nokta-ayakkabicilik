@@ -369,7 +369,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/40841802",
     "category": "",
     "categories": [],
-    "stock": 20,
+    "stock": 19,
     "sizeStock": [
       {
         "size": "36",
@@ -393,7 +393,7 @@
       },
       {
         "size": "41",
-        "stock": 1
+        "stock": 0
       },
       {
         "size": "42",
@@ -3145,112 +3145,6 @@
     ],
     "filename": "49.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/40826356",
-    "category": "",
-    "categories": [],
-    "stock": 27,
-    "sizeStock": [
-      {
-        "size": "36",
-        "stock": 3
-      },
-      {
-        "size": "37",
-        "stock": 3
-      },
-      {
-        "size": "38",
-        "stock": 3
-      },
-      {
-        "size": "39",
-        "stock": 3
-      },
-      {
-        "size": "40",
-        "stock": 3
-      },
-      {
-        "size": "41",
-        "stock": 3
-      },
-      {
-        "size": "42",
-        "stock": 3
-      },
-      {
-        "size": "43",
-        "stock": 3
-      },
-      {
-        "size": "44",
-        "stock": 3
-      }
-    ]
-  },
-  {
-    "id": 179,
-    "title": "Salomon White (36-44)",
-    "price": "3200",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_da8f3f7df4136af293a0f63768e63ffd.webp",
-    "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_da8f3f7df4136af293a0f63768e63ffd.webp",
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_044305e896f8ab9e482f7c64e7c1dc9a.webp"
-    ],
-    "filename": "179.jpeg",
-    "url": "https://www.shopier.com/noktaayakkabi/52907887",
-    "category": "",
-    "categories": [],
-    "stock": 26,
-    "sizeStock": [
-      {
-        "size": "36",
-        "stock": 3
-      },
-      {
-        "size": "37",
-        "stock": 3
-      },
-      {
-        "size": "38",
-        "stock": 3
-      },
-      {
-        "size": "39",
-        "stock": 3
-      },
-      {
-        "size": "40",
-        "stock": 3
-      },
-      {
-        "size": "41",
-        "stock": 3
-      },
-      {
-        "size": "42",
-        "stock": 3
-      },
-      {
-        "size": "43",
-        "stock": 2
-      },
-      {
-        "size": "44",
-        "stock": 3
-      }
-    ]
-  },
-  {
-    "id": 180,
-    "title": "Salomon Black (36-44)",
-    "price": "3200",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_45c19ae68b89e066aa5be71a3bcc795b.webp",
-    "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_45c19ae68b89e066aa5be71a3bcc795b.webp",
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_c9ec883f54bdbd9f6d5c37689abb4587.webp"
-    ],
-    "filename": "180.jpeg",
-    "url": "https://www.shopier.com/noktaayakkabi/52907831",
     "category": "",
     "categories": [],
     "stock": 27,
