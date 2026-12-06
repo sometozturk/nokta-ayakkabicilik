@@ -5,7 +5,8 @@
     "price": "1450",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_6f0e405255d1aa522972f17f6ac67610.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_6f0e405255d1aa522972f17f6ac67610.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_6f0e405255d1aa522972f17f6ac67610.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_b166f5f22df46500a3211a31a632cba3.webp"
     ],
     "filename": "51.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/50852879",
@@ -61,7 +62,8 @@
     "price": "1400",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_de9c4d9d19985fbe8a837117785526a9.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_de9c4d9d19985fbe8a837117785526a9.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_de9c4d9d19985fbe8a837117785526a9.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_8124c6bde29964ee0ae6e6c91f975217.webp"
     ],
     "filename": "28.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/40842343",
@@ -415,13 +417,14 @@
     "price": "1400",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_5a0d4549661c0925b7886df82428aa95.png",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_5a0d4549661c0925b7886df82428aa95.png"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_5a0d4549661c0925b7886df82428aa95.png",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_ad48666f7dad522e54d800ca54b72dbe.webp"
     ],
     "filename": "6.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/43639776",
     "category": "",
     "categories": [],
-    "stock": 21,
+    "stock": 20,
     "sizeStock": [
       {
         "size": "36",
@@ -457,7 +460,7 @@
       },
       {
         "size": "44",
-        "stock": 2
+        "stock": 1
       }
     ]
   },
@@ -518,9 +521,9 @@
     "id": 41,
     "title": "Adidas Campus Black (36-45)",
     "price": "1300",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_657ebea805a518fbd965e7be227bc73b.png",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_ab689c561b59e28a23890a18f0abe05a.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_657ebea805a518fbd965e7be227bc73b.png",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_ab689c561b59e28a23890a18f0abe05a.jpeg",
       "https://cdn.shopier.app/pictures_large/noktaayakkabi_fc625b89bef3b07418f3f2f32c0980f9.jpeg"
     ],
     "filename": "41.jpeg",
@@ -573,7 +576,8 @@
     "price": "1500",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_de1046184cbdc4fdaa83432574c994c5.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_de1046184cbdc4fdaa83432574c994c5.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_de1046184cbdc4fdaa83432574c994c5.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_2fc222a52438028f37e3284cabb027cc.webp"
     ],
     "filename": "53.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/50852480",
@@ -864,7 +868,8 @@
     "price": "1500",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_7ca59bbb1f531c9a9539860a67fbb075.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_7ca59bbb1f531c9a9539860a67fbb075.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_7ca59bbb1f531c9a9539860a67fbb075.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_de1c45adb718ab52e8f759299298bee2.webp"
     ],
     "filename": "54.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/50850691",
@@ -973,7 +978,8 @@
     "price": "1249",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_4071ae3db74580a26a47d60291489a94.png",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_4071ae3db74580a26a47d60291489a94.png"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_4071ae3db74580a26a47d60291489a94.png",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_ef81658310ff035f305402cdc654d676.webp"
     ],
     "filename": "161.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/52539511",
@@ -1207,9 +1213,9 @@
     "id": 7,
     "title": "Adidas Terrex (36-44)",
     "price": "1999",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_99fa495674043bf2da71f1d7a196e841.png",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_c4b63a6634d7dd5dd52d4835b3a2759d.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_99fa495674043bf2da71f1d7a196e841.png",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_c4b63a6634d7dd5dd52d4835b3a2759d.jpeg",
       "https://cdn.shopier.app/pictures_large/noktaayakkabi_08ce1187affbcb276d10f934b471ec04.jpeg"
     ],
     "filename": "7.jpeg",
@@ -2694,9 +2700,9 @@
     "id": 10,
     "title": "Calvin Klein Black-White (36-44)",
     "price": "1100",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_037b140109dece0edca868ee3d0c40e9.png",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_ae4394984ef864f043b72adc8ab91f91.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_037b140109dece0edca868ee3d0c40e9.png",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_ae4394984ef864f043b72adc8ab91f91.jpeg",
       "https://cdn.shopier.app/pictures_large/noktaayakkabi_29b9f6738a3b2264ed863b18b73bbc5f.jpeg"
     ],
     "filename": "10.jpeg",
@@ -3609,11 +3615,11 @@
   },
   {
     "id": 171,
-    "title": "Nike p6000 Pink-Silver (36-40)",
+    "title": "Nike p-6000 Pink-Silver (36-40)",
     "price": "2099",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_2ec78ab4520cccb930346b85b1c1929f.png",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_dc29c47b7ec1ffdd66e9a9a83fe7c0da.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_2ec78ab4520cccb930346b85b1c1929f.png"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_dc29c47b7ec1ffdd66e9a9a83fe7c0da.jpeg"
     ],
     "filename": "171.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/52534352",
