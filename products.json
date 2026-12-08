@@ -672,7 +672,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/50853560",
     "category": "",
     "categories": [],
-    "stock": 27,
+    "stock": 26,
     "sizeStock": [
       {
         "size": "36",
@@ -684,7 +684,7 @@
       },
       {
         "size": "38",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "39",
@@ -3194,6 +3194,82 @@
     ]
   },
   {
+    "id": 179,
+    "title": "Chelsea Erkek Bot (40-44)",
+    "price": "2100",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_b71c2413b15b4932c8104291df43f259.jpeg",
+    "images": [
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_b71c2413b15b4932c8104291df43f259.jpeg"
+    ],
+    "filename": "179.jpeg",
+    "url": "https://www.shopier.com/noktaayakkabi/53966025",
+    "category": "Erkek Bot",
+    "categories": [
+      "Erkek Bot"
+    ],
+    "stock": 15,
+    "sizeStock": [
+      {
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "size": "44",
+        "stock": 3
+      }
+    ]
+  },
+  {
+    "id": 180,
+    "title": "Chelsea Tokalı Deri Erkek Bot (40-44)",
+    "price": "2360",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_063b6938e87f4a0a020ef39fb08c31a8.jpeg",
+    "images": [
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_063b6938e87f4a0a020ef39fb08c31a8.jpeg"
+    ],
+    "filename": "180.jpeg",
+    "url": "https://www.shopier.com/noktaayakkabi/53965918",
+    "category": "Erkek Bot",
+    "categories": [
+      "Erkek Bot"
+    ],
+    "stock": 15,
+    "sizeStock": [
+      {
+        "size": "40",
+        "stock": 3
+      },
+      {
+        "size": "41",
+        "stock": 3
+      },
+      {
+        "size": "42",
+        "stock": 3
+      },
+      {
+        "size": "43",
+        "stock": 3
+      },
+      {
+        "size": "44",
+        "stock": 3
+      }
+    ]
+  },
+  {
     "id": 162,
     "title": "Nike Tn White (36-45)",
     "price": "2350",
@@ -3727,10 +3803,10 @@
   {
     "id": 174,
     "title": "Chelsea Lastikli Bot (40-44)",
-    "price": "2960",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_25a04022b0208e15ced22d1252a2774d.jpeg",
+    "price": "2360",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_03f2f39eaa62f8bb6a29dc1d5383df58.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_25a04022b0208e15ced22d1252a2774d.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_03f2f39eaa62f8bb6a29dc1d5383df58.jpeg"
     ],
     "filename": "174.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/52427312",
@@ -3765,7 +3841,7 @@
   {
     "id": 175,
     "title": "Chelsea Deri Fermuarlı Bot (40-44)",
-    "price": "2960",
+    "price": "2360",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_5316cbea7e8d256d5874859287f5f642.png",
     "images": [
       "https://cdn.shopier.app/pictures_large/noktaayakkabi_5316cbea7e8d256d5874859287f5f642.png",
@@ -6052,8 +6128,8 @@
   },
   {
     "id": 105,
-    "title": "Deri Erkek Bot",
-    "price": "3400",
+    "title": "İçi Yünlü Deri Erkek Bot",
+    "price": "2750",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_d774184e58b8a6bda6b15ae916059374.jpeg",
     "images": [
       "https://cdn.shopier.app/pictures_large/noktaayakkabi_d774184e58b8a6bda6b15ae916059374.jpeg"
