@@ -1220,8 +1220,10 @@
     ],
     "filename": "7.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/42802940",
-    "category": "",
-    "categories": [],
+    "category": "Erkek Bot",
+    "categories": [
+      "Erkek Bot"
+    ],
     "stock": 26,
     "sizeStock": [
       {
@@ -3196,10 +3198,11 @@
   {
     "id": 179,
     "title": "Chelsea Erkek Bot (40-44)",
-    "price": "2100",
+    "price": "1999",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_b71c2413b15b4932c8104291df43f259.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_b71c2413b15b4932c8104291df43f259.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_b71c2413b15b4932c8104291df43f259.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_867896656d8d58fe16abf3167627fc1e.jpeg"
     ],
     "filename": "179.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/53966025",
@@ -3237,7 +3240,8 @@
     "price": "2360",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_063b6938e87f4a0a020ef39fb08c31a8.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_063b6938e87f4a0a020ef39fb08c31a8.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_063b6938e87f4a0a020ef39fb08c31a8.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_659b78b9bb75969bd598c00dcc85d668.jpeg"
     ],
     "filename": "180.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/53965918",
@@ -5689,7 +5693,8 @@
     "price": "1999",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_ff56eb93791fab113bd91e56608004d6.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_ff56eb93791fab113bd91e56608004d6.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_ff56eb93791fab113bd91e56608004d6.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_8e30570c97eb607e9c633f487b55db5c.jpeg"
     ],
     "filename": "96.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/51722577",
@@ -5698,7 +5703,7 @@
       "Erkek Bot",
       "Kadın Bot"
     ],
-    "stock": 25,
+    "stock": 24,
     "sizeStock": [
       {
         "size": "36",
@@ -5730,7 +5735,7 @@
       },
       {
         "size": "43",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "44",
@@ -5953,7 +5958,8 @@
     "price": "2100",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_44332ec469c181916e9ac89d07d6df7e.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_44332ec469c181916e9ac89d07d6df7e.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_44332ec469c181916e9ac89d07d6df7e.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_cc975813de9eb33c5efc3459ff715aaa.jpeg"
     ],
     "filename": "101.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/51722265",
@@ -5991,7 +5997,8 @@
     "price": "1999",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_e34e607930b11a974875e37c8b7d1b9e.jpeg",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_e34e607930b11a974875e37c8b7d1b9e.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_e34e607930b11a974875e37c8b7d1b9e.jpeg",
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_7c2592fc774d5fed57a7d3eddd6cc953.jpeg"
     ],
     "filename": "102.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/51722230",
