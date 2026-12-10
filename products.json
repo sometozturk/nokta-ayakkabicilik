@@ -424,7 +424,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/43639776",
     "category": "",
     "categories": [],
-    "stock": 20,
+    "stock": 19,
     "sizeStock": [
       {
         "size": "36",
@@ -452,7 +452,7 @@
       },
       {
         "size": "42",
-        "stock": 2
+        "stock": 1
       },
       {
         "size": "43",
@@ -2548,7 +2548,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/40841909",
     "category": "",
     "categories": [],
-    "stock": 26,
+    "stock": 25,
     "sizeStock": [
       {
         "size": "36",
@@ -2580,7 +2580,7 @@
       },
       {
         "size": "43",
-        "stock": 2
+        "stock": 1
       },
       {
         "size": "44",
@@ -5703,7 +5703,7 @@
       "Erkek Bot",
       "Kadın Bot"
     ],
-    "stock": 22,
+    "stock": 21,
     "sizeStock": [
       {
         "size": "36",
@@ -5739,7 +5739,7 @@
       },
       {
         "size": "44",
-        "stock": 1
+        "stock": 0
       }
     ]
   },
@@ -6007,7 +6007,7 @@
       "Erkek Bot",
       "Kadın Bot"
     ],
-    "stock": 24,
+    "stock": 23,
     "sizeStock": [
       {
         "size": "36",
@@ -6035,7 +6035,7 @@
       },
       {
         "size": "42",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "43",
@@ -6465,7 +6465,7 @@
     "categories": [
       "Çocuk Sneakers"
     ],
-    "stock": 30,
+    "stock": 29,
     "sizeStock": [
       {
         "size": "26",
@@ -6493,7 +6493,7 @@
       },
       {
         "size": "32",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "33",
