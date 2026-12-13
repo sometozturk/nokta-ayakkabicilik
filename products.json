@@ -5703,7 +5703,7 @@
       "Erkek Bot",
       "Kadın Bot"
     ],
-    "stock": 21,
+    "stock": 20,
     "sizeStock": [
       {
         "size": "36",
@@ -5731,7 +5731,7 @@
       },
       {
         "size": "42",
-        "stock": 2
+        "stock": 1
       },
       {
         "size": "43",
@@ -6007,7 +6007,7 @@
       "Erkek Bot",
       "Kadın Bot"
     ],
-    "stock": 21,
+    "stock": 20,
     "sizeStock": [
       {
         "size": "36",
@@ -6043,7 +6043,7 @@
       },
       {
         "size": "44",
-        "stock": 2
+        "stock": 1
       }
     ]
   },
