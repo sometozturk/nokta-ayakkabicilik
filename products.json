@@ -69,7 +69,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/40842343",
     "category": "",
     "categories": [],
-    "stock": 24,
+    "stock": 23,
     "sizeStock": [
       {
         "size": "36",
@@ -89,7 +89,7 @@
       },
       {
         "size": "40",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "41",
@@ -5703,7 +5703,7 @@
       "Erkek Bot",
       "Kadın Bot"
     ],
-    "stock": 18,
+    "stock": 17,
     "sizeStock": [
       {
         "size": "36",
@@ -5727,7 +5727,7 @@
       },
       {
         "size": "41",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "42",
