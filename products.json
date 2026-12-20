@@ -3818,7 +3818,7 @@
     "categories": [
       "Erkek Bot"
     ],
-    "stock": 15,
+    "stock": 14,
     "sizeStock": [
       {
         "size": "40",
@@ -3826,7 +3826,7 @@
       },
       {
         "size": "41",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "42",
