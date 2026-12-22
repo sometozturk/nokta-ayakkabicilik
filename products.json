@@ -69,7 +69,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/40842343",
     "category": "",
     "categories": [],
-    "stock": 23,
+    "stock": 22,
     "sizeStock": [
       {
         "size": "36",
@@ -97,7 +97,7 @@
       },
       {
         "size": "42",
-        "stock": 3
+        "stock": 2
       },
       {
         "size": "43",
@@ -122,7 +122,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/40842277",
     "category": "",
     "categories": [],
-    "stock": 23,
+    "stock": 22,
     "sizeStock": [
       {
         "size": "36",
@@ -150,7 +150,7 @@
       },
       {
         "size": "42",
-        "stock": 2
+        "stock": 1
       },
       {
         "size": "43",
@@ -1374,10 +1374,9 @@
     "id": 33,
     "title": "Nike Dunk Low Pro Brown (36-45)",
     "price": "1249",
-    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_b83963696483cad78c15402c5f7d6f3a.jpeg",
+    "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_1b523c51f93059f489f4bc376d6f2211.webp",
     "images": [
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_b83963696483cad78c15402c5f7d6f3a.jpeg",
-      "https://cdn.shopier.app/pictures_large/noktaayakkabi_83f288d8b510a64479a4333dbe0ad765.jpeg"
+      "https://cdn.shopier.app/pictures_large/noktaayakkabi_1b523c51f93059f489f4bc376d6f2211.webp"
     ],
     "filename": "33.jpeg",
     "url": "https://www.shopier.com/noktaayakkabi/40842120",
