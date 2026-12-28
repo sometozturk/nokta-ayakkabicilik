@@ -33,24 +33,15 @@
         /^192\.168\./.test(h) || /^172\.(1[6-9]|2\d|3[01])\./.test(h);
     if (local) { w.fbq = function () {}; w.fbq.loaded = true; }
 })(window);
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+// Pixel dosyası (fbevents.js) burada yüklenmez: ziyaretçi izin verirse consent.js yükler.
+// İzin gelene kadar olaylar yalnızca sayfa belleğinde bekler; reddedilirse silinir.
+!function(f,n){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-// Pixel varsayılan açık; ziyaretçi alt bilgideki "Çerez tercihleri"nden reddederse durur (consent.js).
-(function () {
-    var denied = false;
-    try { denied = window.localStorage.getItem('nokta-consent') === 'denied'; } catch (e) {}
-    if (denied) fbq('consent', 'revoke');
-})();
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
 fbq('init', '1623153919352122');
 fbq('track', 'PageView');
 </script>
-<script src="consent.js" defer></script>
+<script src="/consent.js" defer></script>
 <script src="/assets/nokta-ga.js" defer></script>
 <!-- End Meta Pixel Code -->
 <script>
@@ -1615,14 +1606,10 @@ document.addEventListener('click', function (e) {
             </div>
             <label class="auth-checkbox auth-register-only" data-auth-register-only>
                 <input id="security-check" type="checkbox">
-                <span>Güvenlik doğrulamasını tamamladığımı ve üyelik şartlarını kabul ediyorum.</span>
-            </label>
-            <label class="auth-checkbox auth-register-only" data-auth-register-only>
-                <input id="marketing-consent" type="checkbox">
-                <span>KVKK kapsamında Nokta Ayakkabıcılık bana kampanya, ürün ve güncelleme mesajı gönderebilir.</span>
+                <span><a href="/bilgilendirme.html#uyelik" target="_blank" rel="noopener">Üyelik şartlarını</a> okudum, kabul ediyorum.</span>
             </label>
             <button class="auth-submit" id="auth-submit" type="submit">Kayıt Ol</button>
-            <p class="auth-terms auth-register-only" data-auth-register-only>Kayıt olarak <a href="bilgilendirme.html#kvkk">KVKK</a> ve <a href="bilgilendirme.html#iade">üyelik sözleşmesini</a> kabul etmiş olursunuz.</p>
+            <p class="auth-terms auth-register-only" data-auth-register-only>Kişisel verilerinizin nasıl işlendiği <a href="/bilgilendirme.html#kvkk" target="_blank" rel="noopener">KVKK Aydınlatma Metni</a>'nde açıklanır.</p>
             <p class="auth-inline-note auth-spam-note">Doğrulama e-postası bazen Spam veya Reklam klasörüne düşebilir. Eğer gelmezse tekrar gönderebilirsiniz.</p>
             <p class="auth-success" id="auth-success" role="status" aria-live="polite">Kayıt başarılı! Profiliniz oluşturuldu.</p>
         </form>
@@ -1658,7 +1645,11 @@ document.addEventListener('click', function (e) {
         <button class="modal-close" id="tryon-close" type="button" aria-label="Kombin denemeyi kapat">&times;</button>
         <h2 class="tryon-heading" id="tryon-title">Kombininde Dene</h2>
         <p class="tryon-lead" id="tryon-lead">Bir fotoğraf seç; ayakkabını fotoğrafının üzerine yerleştirip sonucu cihazında hazırlayalım.</p>
-        <p class="tryon-key-note">Fotoğrafın güvenli Firebase bağlantısı üzerinden AI servisine gönderilir ve işlem tamamlanınca saklanmaz.</p>
+        <p class="tryon-key-note">Fotoğrafın, görseli oluşturması için yurt dışındaki FASHN yapay zekâ servisine gönderilir; biz saklamayız. <a href="/bilgilendirme.html#sanal-deneme" target="_blank" rel="noopener">Ayrıntılar</a></p>
+        <label class="tryon-consent" style="display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font-size:13px;line-height:1.5;cursor:pointer;">
+            <input id="tryon-consent" type="checkbox" style="margin-top:3px;flex:none;">
+            <span>18 yaşından büyüğüm, fotoğraftaki kişi benim. Fotoğrafımın deneme görseli için yurt dışındaki FASHN servisine aktarılmasına açık rıza veriyorum.</span>
+        </label>
         <label class="tryon-input" for="tryon-file">
             <input id="tryon-file" type="file" accept="image/*,.heic,.heif,.heif-sequence,.heic-sequence">
             <span>Galeriden fotoğraf seç</span>
@@ -1689,6 +1680,19 @@ document.addEventListener('click', function (e) {
     </section>
 </div>
 
+<script>
+// Kombininde Dene: açık rıza kutusu işaretlenmeden fotoğraf hiçbir yere gönderilmez.
+window.addEventListener('click', function (e) {
+    if (!e.target.closest || !e.target.closest('#tryon-create')) return;
+    var box = document.getElementById('tryon-consent');
+    if (box && box.checked) return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    var status = document.getElementById('tryon-status');
+    if (status) status.textContent = 'Devam etmek için fotoğraf onay kutusunu işaretlemen gerekiyor.';
+    if (box) box.focus();
+}, true);
+</script>
 <!-- Firebase (üyelik ve Kombininde Dene) içerik çizildikten sonra yüklenir; <head> içinde sayfanın açılmasını bekletiyordu. -->
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>

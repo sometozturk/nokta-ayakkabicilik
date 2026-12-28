@@ -31,20 +31,11 @@
             /^192\.168\./.test(h) || /^172\.(1[6-9]|2\d|3[01])\./.test(h);
         if (local) { w.fbq = function () {}; w.fbq.loaded = true; }
     })(window);
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    // Pixel varsayılan açık; ziyaretçi alt bilgideki "Çerez tercihleri"nden reddederse durur (consent.js).
-    (function () {
-        var denied = false;
-        try { denied = window.localStorage.getItem('nokta-consent') === 'denied'; } catch (e) {}
-        if (denied) fbq('consent', 'revoke');
-    })();
+    // Pixel dosyası (fbevents.js) burada yüklenmez: ziyaretçi izin verirse consent.js yükler.
+// İzin gelene kadar olaylar yalnızca sayfa belleğinde bekler; reddedilirse silinir.
+!function(f,n){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
     fbq('init', '1623153919352122');
     fbq('track', 'PageView');
     document.addEventListener('click', function (e) {
@@ -60,7 +51,7 @@
         });
     });
     </script>
-    <script src="consent.js" defer></script>
+    <script src="/consent.js" defer></script>
 <script src="/assets/nokta-ga.js" defer></script>
     <!-- End Meta Pixel Code -->
     <link rel="preconnect" href="https://fonts.googleapis.com">

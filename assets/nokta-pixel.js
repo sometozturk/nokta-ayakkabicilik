@@ -11,19 +11,14 @@
         /^192\.168\./.test(h) || /^172\.(1[6-9]|2\d|3[01])\./.test(h);
     if (local) { w.fbq = function () {}; w.fbq.loaded = true; }
 
-    !function (f, b, e, v, n, t, s) {
+    // fbevents.js'i yalnızca izin verilirse consent.js yükler; o ana kadar olaylar bellekte bekler.
+    !function (f, n) {
         if (f.fbq) return; n = f.fbq = function () {
             n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments);
         };
-        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
-        n.queue = []; t = b.createElement(e); t.async = !0;
-        t.src = v; s = b.getElementsByTagName(e)[0];
-        s.parentNode.insertBefore(t, s);
-    }(w, d, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+        if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = [];
+    }(w);
 
-    var denied = false;
-    try { denied = w.localStorage.getItem('nokta-consent') === 'denied'; } catch (e) {}
-    if (denied) fbq('consent', 'revoke');
     fbq('init', '1623153919352122');
     fbq('track', 'PageView');
 

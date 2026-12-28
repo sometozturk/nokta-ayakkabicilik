@@ -1,7 +1,7 @@
 /*
  * Nokta Ayakkabıcılık – Google Analytics 4 (G-N8YSLF1FX2)
  * - Yerel test adreslerinde yüklenmez.
- * - Ziyaretçi alt bilgideki "Çerez tercihleri"nden reddettiyse yüklenmez (consent.js ile aynı tercih).
+ * - Yalnızca ziyaretçi analiz çerezlerine izin verdiyse yüklenir (tercihi consent.js saklar).
  * - Shopier'e giden "Satın Al" tıklamaları ve Instagram tıklamaları olay olarak gönderilir.
  */
 (function (w, d) {
@@ -11,9 +11,16 @@
     var local = w.location.protocol === 'file:' || h === '' || h === 'localhost' || h === '::1' || h === '[::1]' ||
         /\.localhost$/.test(h) || /\.local$/.test(h) || /^127\./.test(h) || /^10\./.test(h) ||
         /^192\.168\./.test(h) || /^172\.(1[6-9]|2\d|3[01])\./.test(h);
-    var denied = false;
-    try { denied = w.localStorage.getItem('nokta-consent') === 'denied'; } catch (e) {}
-    if (local || denied || w.__noktaGA) return;
+    if (local) return;
+
+    function allowed() {
+        var v = null;
+        try { v = w.localStorage.getItem('nokta-consent'); } catch (e) {}
+        return v === 'granted' || v === 'analytics';
+    }
+
+    function load() {
+    if (w.__noktaGA) return;
     w.__noktaGA = true;
 
     w.dataLayer = w.dataLayer || [];
@@ -41,4 +48,8 @@
             w.gtag('event', 'instagram_tikla', { link_url: href, page_path: w.location.pathname });
         }
     }, true);
+    }
+
+    w.NoktaGA = { load: load };
+    if (allowed()) load();
 })(window, document);
