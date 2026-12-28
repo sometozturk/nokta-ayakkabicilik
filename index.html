@@ -1407,7 +1407,7 @@ document.addEventListener('click', function (e) {
     <section class="tryon-modal" role="dialog" aria-modal="true" aria-labelledby="tryon-title">
         <button class="modal-close" id="tryon-close" type="button" aria-label="Kombin denemeyi kapat">&times;</button>
         <h2 class="tryon-heading" id="tryon-title">Kombininde Dene</h2>
-        <p class="tryon-lead" id="tryon-lead">Bir fotoğraf seç; ayakkabını fotoğrafının üzerine yerleştirip sonucu cihazında hazırlayalım.</p>
+        <p class="tryon-lead" id="tryon-lead">Bir fotoğraf seç; yapay zekâ seçtiğin ayakkabıyı fotoğrafına yerleştirsin.</p>
         <p class="tryon-key-note">Fotoğrafın, görseli oluşturması için yurt dışındaki FASHN yapay zekâ servisine gönderilir; biz saklamayız. <a href="/bilgilendirme.html#sanal-deneme" target="_blank" rel="noopener">Ayrıntılar</a></p>
         <label class="tryon-consent" style="display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;font-size:13px;line-height:1.5;cursor:pointer;">
             <input id="tryon-consent" type="checkbox" style="margin-top:3px;flex:none;">
@@ -2157,7 +2157,7 @@ window.addEventListener('click', function (e) {
             if (tryOnLead) {
                 tryOnLead.textContent = activeTryOnProduct.title
                     ? `${activeTryOnProduct.title} modelini fotoğrafın üzerine yerleştirip sonucu cihazında hazırlayalım.`
-                    : 'Bir fotoğraf seç; ayakkabını fotoğrafının üzerine yerleştirip sonucu cihazında hazırlayalım.';
+                    : 'Bir fotoğraf seç; yapay zekâ seçtiğin ayakkabıyı fotoğrafına yerleştirsin.';
             }
             modal.hidden = false;
             modal.scrollTop = 0;
