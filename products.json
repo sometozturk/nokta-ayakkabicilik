@@ -58,7 +58,7 @@
   },
   {
     "id": 28,
-    "title": "Nike Airforce 1 White (36-44)",
+    "title": "Nike Airforce 1 White (36-47)",
     "price": "1400",
     "image": "https://cdn.shopier.app/pictures_large/noktaayakkabi_de9c4d9d19985fbe8a837117785526a9.jpeg",
     "images": [
@@ -69,7 +69,7 @@
     "url": "https://www.shopier.com/noktaayakkabi/40842343",
     "category": "",
     "categories": [],
-    "stock": 21,
+    "stock": 30,
     "sizeStock": [
       {
         "size": "36",
@@ -105,6 +105,18 @@
       },
       {
         "size": "44",
+        "stock": 3
+      },
+      {
+        "size": "45",
+        "stock": 3
+      },
+      {
+        "size": "46",
+        "stock": 3
+      },
+      {
+        "size": "47",
         "stock": 3
       }
     ]
